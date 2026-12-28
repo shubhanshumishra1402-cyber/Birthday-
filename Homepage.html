@@ -1,179 +1,161 @@
-<body style="
-background:linear-gradient(
-to bottom,
-#3b0100 0%,
-#360005 55%,
-#300000 100%
-);
-text-align:center;
-padding-top:60px;height:100vh;
-overflow:hidden;
-">
-<audio id="birthdaySong" src="countonme.mp3" preload="auto"></audio>
-<div style="margin-top:10px;">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Happiest Birthday</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    background: linear-gradient(to bottom, #3b0100 0%, #360005 55%, #300000 100%);
+    color: #fff;
+    touch-action: pan-y;
+  }
+  .lights-top {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(480px, 100vw);
+    height: auto;
+    z-index: 20;
+    pointer-events: none;
+  }
+  .stage {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    min-height: 100dvh;
+    margin: 0 auto;
+    padding: 78px 16px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+  }
+  .wishing {
+    color: #f3c96b;
+    font-size: 20px;
+    font-style: italic;
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    text-shadow: 0 0 8px rgba(255,215,0,.5);
+  }
+  .title {
+    font-size: clamp(40px, 11vw, 54px);
+    font-weight: bold;
+    line-height: 0.95;
+    color: #fffdf8;
+    font-family: Georgia, serif;
+    text-shadow: 0 0 8px rgba(255,255,255,.7), 0 0 20px rgba(255,255,255,.35), 3px 3px 6px rgba(0,0,0,.35);
+  }
+  .subtitle {
+    margin-top: 10px;
+    font-size: clamp(26px, 7.5vw, 34px);
+    font-style: italic;
+    color: #f3c96b;
+    font-family: Georgia, serif;
+    text-shadow: 0 0 8px rgba(255,215,0,.4);
+  }
+  .quote-box {
+    margin-top: 14px;
+    font-size: 15px;
+    line-height: 1.55;
+    font-family: Arial, sans-serif;
+  }
+  .divider { color: #d6b15b; font-size: 17px; margin: 6px 0; }
+  .cake-row {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 14px 0 18px;
+  }
+  .balloon {
+    position: relative;
+    width: clamp(92px, 25vw, 128px);
+    height: auto;
+    flex: 0 0 auto;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .balloon.right { transform: scaleX(-1); }
+  .cake {
+    position: relative;
+    width: clamp(190px, 48vw, 255px);
+    height: auto;
+    margin: 0 -22px;
+    z-index: 3;
+    filter: drop-shadow(0 0 25px rgba(255,220,120,.6));
+  }
+  .cta-link { display: inline-block; width: min(360px, 92%); text-decoration: none; z-index: 5; }
+  .cta-btn {
+    width: 100%;
+    background: linear-gradient(to bottom, #8b0d22, #5b0015);
+    color: #f6d36b;
+    padding: 16px 28px;
+    border: 2px solid #d6b15b;
+    border-radius: 40px;
+    font-size: 21px;
+    font-family: Georgia, serif;
+    box-shadow: 0 0 15px rgba(0,0,0,.4);
+  }
+  #openingScreen {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+</style>
+</head>
+<body>
+  <audio id="birthdaySong" src="countonme.mp3" preload="auto"></audio>
+  <img class="lights-top" src="Lighttt1.png" alt="Lights">
 
-<div style="color:#f3c96b;
-font-size:20px;
-font-style:italic;
-font-family:Georgia,serif;
-letter-spacing:1px;
-margin-bottom:8px;
-text-shadow:0 0 8px rgba(255,215,0,.5);">
-✨ Wishing You The ✨
-</div>
+  <main class="stage">
+    <div>
+      <div class="wishing">&#10024; Wishing You The &#10024;</div>
+      <div class="title">Happiest<br>Birthday</div>
+      <div class="subtitle">Dear Juhi Ma'am</div>
+      <div class="quote-box">
+        <div class="divider">&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472; &#9829; &#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;</div>
+        <div>May your day be as beautiful<br>as the smile you give to others.</div>
+        <div class="divider">&#10084;&#65039; &#10024; &#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472; &#9829; &#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472; &#10024; &#10084;&#65039;</div>
+      </div>
+    </div>
 
-<div style="
-font-size:54px;
-font-weight:bold;
-line-height:.9;
-color:#fffdf8;
-font-family:Georgia,serif;
-text-shadow:
-0 0 8px rgba(255,255,255,.7),
-0 0 20px rgba(255,255,255,.35),
-3px 3px 6px rgba(0,0,0,.35);">
-Happiest<br>Birthday
-</div>
+    <div class="cake-row">
+      <img class="balloon left" src="Balloonss.png" alt="Balloon Left">
+      <img class="cake" src="cake.png" alt="Cake">
+      <img class="balloon right" src="Balloonss.png" alt="Balloon Right">
+    </div>
 
-<div style="
-margin-top:10px;
-font-size:34px;
-font-style:italic;
-color:#f3c96b;
-font-family:Georgia,serif;
-text-shadow:0 0 8px rgba(255,215,0,.4);">
-Dear Juhi Ma'am
-</div>
-<div style="margin-top:18px;color:#fff;font-size:15px;line-height:1.6;font-family:Arial,sans-serif;">
+    <a class="cta-link" href="welcome.html">
+      <button class="cta-btn" type="button">Start the Surprise &#127873;</button>
+    </a>
+  </main>
 
-<div style="color:#d6b15b;font-size:18px;">
-──────── ♥ ────────
-</div>
+  <div id="openingScreen">
+    <button class="cta-btn" style="width:auto;padding:16px 38px;" onclick="turnOnLights()" type="button">
+      Turn On Lights &#128161;
+    </button>
+  </div>
 
-<div>
-May your day be as beautiful<br>
-as the smile you give to others.
-</div>
-
-<div style="color:#d6b15b;font-size:18px;margin-top:8px;">
-❤️ ✨ ──────── ♥ ──────── ✨ ❤️
-</div>
-
-</div>
-<img src="cake.png" style="width:250px; margin-top:70px; filter:drop-shadow(0 0 25px rgba(255,220,120,.6));">
-
-<a href="welcome.html">
-<button style="
-background:linear-gradient(to bottom,#8b0d22,#5b0015);
-color:#f6d36b;
-padding:16px 40px;
-border:2px solid #d6b15b;
-border-radius:40px;
-font-size:22px;
-font-family:Georgia,serif;
-box-shadow:0 0 15px rgba(0,0,0,.4);
-">
-Start the Surprise 🎁
-</button>
-</button>
-</a>
- <img src="Lighttt1.png"
-style="position:fixed;top:0;left:0;width:100%;z-index:999;pointer-events:none;">
-... <div style="position:fixed;top:140px;left:12px;font-size:18px;opacity:.8;pointer-events:none;">
-❤️ ✨ 
-</div> <div style="position:fixed;top:140px;left:12px;font-size:18px;opacity:.8;pointer-events:none;">
-
-</div>
-
-<div style="position:fixed;top:355px;left:8px;font-size:20px;opacity:.75;pointer-events:none;">
-
-</div>
-
-<div style="position:fixed;top:355px;right:8px;font-size:20px;opacity:.75;pointer-events:none;">
-<div style="position:fixed;top:140px;left:12px;font-size:18px;opacity:.8;pointer-events:none;">
-🤎<div style="position:fixed;top:140px;left:12px;font-size:18px;opacity:.8;pointer-events:none;">
-
-</div>
-
-<div style="position:fixed;top:140px;right:12px;font-size:18px;opacity:.8;pointer-events:none;">
-
-</div>
-</div>
-
-<div style="position:fixed;top:355px;left:8px;font-size:20px;opacity:.75;pointer-events:none;">
-
-</div>
-
-<div style="position:fixed;top:355px;right:8px;font-size:20px;opacity:.75;pointer-events:none;">
- 
-</div>
-
-</div>
-
-<div style="position:fixed;top:140px;right:12px;font-size:18px;opacity:.8;pointer-events:none;">
-✨ 🤎
-</div>
-<!-- Left Balloon -->
-<img src="Balloonss.png"
-style="
-position:fixed;
-left:-280px;
-bottom:-170px;
-width:380px;
-z-index:0;
-pointer-events:none;
-">
-
-<!-- Right Balloon -->
-<img src="Balloonss.png"
-style="
-position:fixed;
-right:-380px;
-bottom:-70px;
-width:580px;
-transform:scaleX(-1);
-z-index:0;
-pointer-events:none;
-  ">
-  <!-- Opening Black Screen -->
-<div id="openingScreen" style="
-position:fixed;
-top:0;
-left:0;
-width:200%;
-height:200%;
-background:#000;
-z-index:9999;
-display:flex;
-align-items:center;
-justify-content:center;
-">
-
-<button onclick="turnOnLights()" style="
-background:linear-gradient(to bottom,#8b0d22,#5b0015);
-color:#f6d36b;
-padding:16px 38px;
-border:2px solid #d6b15b;
-border-radius:40px;
-font-size:22px;
-font-family:Georgia,serif;
-box-shadow:0 0 20px rgba(214,177,91,.4);
-">
-Turn On Lights 💡
-</button>
-
-</div>
-
-<script>
-function turnOnLights(){
-    document.getElementById("openingScreen").style.display="none";
-    document.getElementById("birthdaySong").play();
-}
-</script>
+  <script>
+    function turnOnLights() {
+      document.getElementById("openingScreen").style.display = "none";
+      const song = document.getElementById("birthdaySong");
+      if (song) song.play().catch(() => {});
+    }
+  </script>
 </body>
 </html>
-</body>
-</html>
-
- 
-
