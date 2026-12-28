@@ -85,18 +85,18 @@
     flex: 0 0 auto;
     z-index: 2;
     pointer-events: none;
-  }
-  .balloon.left { left;-18px;}
-  .balloon.right{ Right;-18px; { transform: scaleX(-1); }
-  .cake {
-    position: fixed;
-    width: clamp(220px, 60vw, 290px);
-    height: auto;
-    margin: 0 -22px;
-    z-index: 4;
-    filter: drop-shadow(0 0 25px rgba(255,220,120,.6));
-  }
-  .cta-link { display: inline-block; width: min(360px, 92%); text-decoration: none; z-index: 5; }
+  .balloon.left { left: -18px; }
+.balloon.right { right: -18px; transform: scaleX(-1); }
+.cake {
+  position: relative;
+  width: clamp(220px, 60vw, 290px);
+  height: auto;
+  margin: 0 auto;
+  z-index: 4;
+  filter: drop-shadow(0 0 25px rgba(255,220,120,.6));
+}
+
+.cta-link { display: inline-block; width: min(360px, 92%); text-decoration: none; z-index: 5; }
   .cta-btn {
     width: 100%;
     background: linear-gradient(to bottom, #8b0d22, #5b0015);
